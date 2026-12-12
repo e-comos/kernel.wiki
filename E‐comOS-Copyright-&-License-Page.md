@@ -37,7 +37,7 @@ The core license for E-comOS code. You don’t need to read the full legal text 
 For all written content (installation guides, dev tutorials, this Copyright Page):  
 - You may copy, modify, and share the documentation — but must:  
   1. Preserve original author attribution (e.g., “This document is based on E-comOS Wiki, original author: [Name]”).  
-  2. Not篡改 core information (e.g., you can’t change “AGPLv3 requires open-source” to “AGPLv3 allows closed-source”).  
+  2. Not edit core information (e.g., you can’t change “AGPLv3 requires open-source” to “AGPLv3 allows closed-source”).  
   3. License your modified version under GNU FDL 1.3 (no re-licensing to closed-source).  
 
 
